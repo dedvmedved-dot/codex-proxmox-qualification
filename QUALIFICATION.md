@@ -1,0 +1,7 @@
+# Codex Proxmox Qualification
+
+Host: pve
+UTC: 2026-08-26T16:30:09+00:00
+
+CODEX_INSTALL=PASS
+GITHUB_WRITE_TEST=PENDING
